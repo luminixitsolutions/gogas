@@ -1,0 +1,3 @@
+{"timestamp":"2026-03-07 08:50:13","endpoint":"employee_photo_added","method":"POST","ip":"152.59.28.179","data":{"employee_id":"UNH92573","employee_name":"Vineet Kushwaha","user_id":"1610"}}
+{"timestamp":"2026-03-07 09:12:28","endpoint":"employee_photo_added","method":"POST","ip":"49.35.208.217","data":{"employee_id":"UNH89444","employee_name":"Rajesh Kashyap","user_id":"1604"}}
+{"timestamp":"2026-03-07 09:41:41","endpoint":"employee_photo_added","method":"POST","ip":"152.59.28.160","data":{"employee_id":"UNH89339","employee_name":"Ajay Kumar Mehra","user_id":"1604"}}

@@ -1,0 +1,8 @@
+{"timestamp":"2026-03-25 01:38:06","endpoint":"employee_photo_added","method":"POST","ip":"49.35.208.148","data":{"employee_id":"UNH91259","employee_name":"Vishwanath Mishra","user_id":"1605"}}
+{"timestamp":"2026-03-25 02:07:17","endpoint":"employee_photo_added","method":"POST","ip":"106.196.18.203","data":{"employee_id":"1217","employee_name":"Mr. Sukanta .","user_id":"1801"}}
+{"timestamp":"2026-03-25 09:02:09","endpoint":"employee_photo_added","method":"POST","ip":"157.33.220.254","data":{"employee_id":"UNH91365","employee_name":"Rohith Shivarkar","user_id":"1364"}}
+{"timestamp":"2026-03-25 09:20:03","endpoint":"employee_photo_added","method":"POST","ip":"157.33.221.54","data":{"employee_id":"UNH91329","employee_name":"Navin Yelsetwar","user_id":"1361"}}
+{"timestamp":"2026-03-25 11:23:54","endpoint":"employee_photo_added","method":"POST","ip":"157.34.94.71","data":{"employee_id":"UNH104074","employee_name":"Digamber Raut","user_id":"1608"}}
+{"timestamp":"2026-03-25 12:45:10","endpoint":"employee_photo_added","method":"POST","ip":"157.34.65.7","data":{"employee_id":"UNH89256","employee_name":"Mr. Rajesh Sadashiv Jadhav","user_id":"1608"}}
+{"timestamp":"2026-03-25 18:28:33","endpoint":"employee_photo_added","method":"POST","ip":"157.34.12.120","data":{"employee_id":"UNH89336","employee_name":"Santosh Laad","user_id":"1607"}}
+{"timestamp":"2026-03-25 18:43:37","endpoint":"employee_photo_added","method":"POST","ip":"49.35.192.151","data":{"employee_id":"UNH104073","employee_name":"Mohit","user_id":"1608"}}

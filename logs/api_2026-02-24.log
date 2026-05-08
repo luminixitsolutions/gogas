@@ -1,0 +1,4 @@
+{"timestamp":"2026-02-24 18:32:50","endpoint":"employee_photo_added","method":"POST","ip":"49.36.33.35","data":{"employee_id":"ALDSOCT06","employee_name":"Rajkumari Sharma","user_id":"1494"}}
+{"timestamp":"2026-02-24 18:37:26","endpoint":"employee_photo_added","method":"POST","ip":"49.36.33.35","data":{"employee_id":"ALDSOCT06","employee_name":"Rajkumari Sharma","user_id":"1494"}}
+{"timestamp":"2026-02-24 19:17:39","endpoint":"employee_photo_added","method":"POST","ip":"49.36.33.35","data":{"employee_id":"ALDSOCT06","employee_name":"Rajkumari Sharma","user_id":"1494"}}
+{"timestamp":"2026-02-24 19:47:29","endpoint":"employee_photo_added","method":"POST","ip":"49.36.33.35","data":{"employee_id":"ALDSOCT06","employee_name":"Rajkumari Sharma","user_id":"1494"}}

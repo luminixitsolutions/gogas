@@ -1,0 +1,5 @@
+{"timestamp":"2026-03-04 12:59:05","endpoint":"employee_photo_added","method":"POST","ip":"49.36.33.35","data":{"employee_id":"E07111993","employee_name":"Mr. Rajat P Dhwnalkar","user_id":"2"}}
+{"timestamp":"2026-03-04 13:17:47","endpoint":"employee_photo_added","method":"POST","ip":"49.36.33.35","data":{"employee_id":"E07111993","employee_name":"Mr. Rajat P Dhwnalkar","user_id":"2"}}
+{"timestamp":"2026-03-04 13:19:08","endpoint":"employee_photo_added","method":"POST","ip":"49.36.33.35","data":{"employee_id":"E07111993","employee_name":"Mr. Rajat P Dhwnalkar","user_id":"2"}}
+{"timestamp":"2026-03-04 13:35:13","endpoint":"employee_photo_added","method":"POST","ip":"49.36.33.35","data":{"employee_id":"E07111993","employee_name":"Mr. Rajat P Dhwnalkar","user_id":"2"}}
+{"timestamp":"2026-03-04 13:41:49","endpoint":"employee_photo_added","method":"POST","ip":"49.36.33.35","data":{"employee_id":"E07111993","employee_name":"Mr. Rajat P Dhwnalkar","user_id":"2"}}

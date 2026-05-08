@@ -1,0 +1,72 @@
+{"timestamp":"2026-04-01 01:12:32","endpoint":"employee_photo_added","method":"POST","ip":"106.216.194.96","data":{"employee_id":"UNH87437","employee_name":"KOTARU VENKATA RAO","user_id":"2278"}}
+{"timestamp":"2026-04-01 02:55:12","endpoint":"employee_photo_added","method":"POST","ip":"157.51.109.1","data":{"employee_id":"CPALDSI20220499","employee_name":"SAKATH ALI","user_id":"1572"}}
+{"timestamp":"2026-04-01 03:00:19","endpoint":"employee_photo_added","method":"POST","ip":"152.57.165.255","data":{"employee_id":"UNH87473","employee_name":"KARTHIK KARUMANCHI","user_id":"2303"}}
+{"timestamp":"2026-04-01 04:18:59","endpoint":"employee_photo_added","method":"POST","ip":"106.216.202.96","data":{"employee_id":"UNH91657","employee_name":"ALOK DAS","user_id":"2278"}}
+{"timestamp":"2026-04-01 04:22:22","endpoint":"employee_photo_added","method":"POST","ip":"157.50.139.47","data":{"employee_id":"","employee_name":"","user_id":""}}
+{"timestamp":"2026-04-01 04:34:09","endpoint":"employee_photo_added","method":"POST","ip":"152.58.168.92","data":{"employee_id":"NEW552","employee_name":"Sanjay Nayak","user_id":"2321"}}
+{"timestamp":"2026-04-01 04:34:48","endpoint":"employee_photo_added","method":"POST","ip":"152.58.168.92","data":{"employee_id":"NEW101","employee_name":"Rahul Patel","user_id":"2321"}}
+{"timestamp":"2026-04-01 04:34:53","endpoint":"employee_photo_added","method":"POST","ip":"106.216.202.96","data":{"employee_id":"UNH91490","employee_name":"NIRAKAR SAHOO","user_id":"2278"}}
+{"timestamp":"2026-04-01 04:35:39","endpoint":"employee_photo_added","method":"POST","ip":"152.58.144.110","data":{"employee_id":"NEW551","employee_name":"Dulu Hajobari","user_id":"2321"}}
+{"timestamp":"2026-04-01 04:36:39","endpoint":"employee_photo_added","method":"POST","ip":"157.51.106.97","data":{"employee_id":"NEW174","employee_name":"BIKAS  KUMAR BARIK","user_id":"2276"}}
+{"timestamp":"2026-04-01 04:36:55","endpoint":"employee_photo_added","method":"POST","ip":"106.216.195.96","data":{"employee_id":"UNH87407","employee_name":"PRAKASH DAS","user_id":"2278"}}
+{"timestamp":"2026-04-01 04:38:17","endpoint":"employee_photo_added","method":"POST","ip":"152.57.204.247","data":{"employee_id":"UNH91481","employee_name":"JAYANT BHOI","user_id":"2276"}}
+{"timestamp":"2026-04-01 04:39:32","endpoint":"employee_photo_added","method":"POST","ip":"106.216.207.96","data":{"employee_id":"UNH91491","employee_name":"KAKARLA SUBHAS CHANDRA BOSE","user_id":"2278"}}
+{"timestamp":"2026-04-01 04:40:41","endpoint":"employee_photo_added","method":"POST","ip":"152.58.6.71","data":{"employee_id":"NEW454","employee_name":"HIRA SANTOSH SINGH","user_id":"2285"}}
+{"timestamp":"2026-04-01 04:42:33","endpoint":"employee_photo_added","method":"POST","ip":"152.58.6.71","data":{"employee_id":"NEW453","employee_name":"KSHITIJ MADHUKAR SOMKUWAR","user_id":"2285"}}
+{"timestamp":"2026-04-01 04:44:10","endpoint":"employee_photo_added","method":"POST","ip":"152.58.6.71","data":{"employee_id":"NEW455","employee_name":"BAPURAO RAMACHANDRA SHINDE","user_id":"2285"}}
+{"timestamp":"2026-04-01 04:45:19","endpoint":"employee_photo_added","method":"POST","ip":"152.57.204.247","data":{"employee_id":"UNH87357","employee_name":"BADHIREDDI RAMAKRISHNA","user_id":"2276"}}
+{"timestamp":"2026-04-01 04:50:46","endpoint":"employee_photo_added","method":"POST","ip":"152.58.6.76","data":{"employee_id":"NEW460","employee_name":"BAGHRAY MURMU","user_id":"2285"}}
+{"timestamp":"2026-04-01 04:53:51","endpoint":"employee_photo_added","method":"POST","ip":"152.58.14.205","data":{"employee_id":"NEW457","employee_name":"BUDHU BINDHANI","user_id":"2285"}}
+{"timestamp":"2026-04-01 04:55:29","endpoint":"employee_photo_added","method":"POST","ip":"152.58.14.205","data":{"employee_id":"NEW462","employee_name":"CHANDAN BINDHANI","user_id":"2285"}}
+{"timestamp":"2026-04-01 04:56:45","endpoint":"employee_photo_added","method":"POST","ip":"152.58.6.146","data":{"employee_id":"NEW458","employee_name":"KAMA TUDU","user_id":"2285"}}
+{"timestamp":"2026-04-01 05:02:05","endpoint":"employee_photo_added","method":"POST","ip":"152.58.14.87","data":{"employee_id":"NEW461","employee_name":"KUNU HEMBRAM","user_id":"2285"}}
+{"timestamp":"2026-04-01 05:03:01","endpoint":"employee_photo_added","method":"POST","ip":"152.58.14.87","data":{"employee_id":"NEW459","employee_name":"RANJIT BINDHANI","user_id":"2285"}}
+{"timestamp":"2026-04-01 05:05:48","endpoint":"employee_photo_added","method":"POST","ip":"27.59.118.20","data":{"employee_id":"UNH87259","employee_name":"DULESHWAR NISHAD","user_id":"2277"}}
+{"timestamp":"2026-04-01 05:06:57","endpoint":"employee_photo_added","method":"POST","ip":"27.59.118.20","data":{"employee_id":"UNH87363","employee_name":"KRISHAN KUMAR","user_id":"2277"}}
+{"timestamp":"2026-04-01 05:07:35","endpoint":"employee_photo_added","method":"POST","ip":"27.59.118.20","data":{"employee_id":"UNH87258","employee_name":"SURAJ NISHAD","user_id":"2277"}}
+{"timestamp":"2026-04-01 05:09:08","endpoint":"employee_photo_added","method":"POST","ip":"27.59.118.20","data":{"employee_id":"UNH91550","employee_name":"SMRUTIRANJAN BEHURA","user_id":"2277"}}
+{"timestamp":"2026-04-01 05:10:45","endpoint":"employee_photo_added","method":"POST","ip":"27.59.118.20","data":{"employee_id":"NEW204","employee_name":"MANIRAM SAHU","user_id":"2277"}}
+{"timestamp":"2026-04-01 05:12:20","endpoint":"employee_photo_added","method":"POST","ip":"27.59.118.20","data":{"employee_id":"UNH91827","employee_name":"BALRAM YADAV","user_id":"2277"}}
+{"timestamp":"2026-04-01 05:13:18","endpoint":"employee_photo_added","method":"POST","ip":"27.59.118.20","data":{"employee_id":"UNH107015","employee_name":"SUDAMA NISHAD","user_id":"2277"}}
+{"timestamp":"2026-04-01 05:15:31","endpoint":"employee_photo_added","method":"POST","ip":"27.59.118.20","data":{"employee_id":"UNH106926","employee_name":"KISHORE PILLAI","user_id":"2277"}}
+{"timestamp":"2026-04-01 05:32:40","endpoint":"employee_photo_added","method":"POST","ip":"157.35.82.155","data":{"employee_id":"NEW225","employee_name":"KRISHNA CHAITANYA M","user_id":"2268"}}
+{"timestamp":"2026-04-01 05:38:56","endpoint":"employee_photo_added","method":"POST","ip":"223.225.110.102","data":{"employee_id":"UNH88321","employee_name":"SANJAY KUMAR","user_id":"2269"}}
+{"timestamp":"2026-04-01 05:39:21","endpoint":"employee_photo_added","method":"POST","ip":"223.225.110.102","data":{"employee_id":"UNH91693","employee_name":"RAJESH SHARMA","user_id":"2269"}}
+{"timestamp":"2026-04-01 05:40:25","endpoint":"employee_photo_added","method":"POST","ip":"27.60.6.110","data":{"employee_id":"UNH91550","employee_name":"SMRUTIRANJAN BEHURA","user_id":"2277"}}
+{"timestamp":"2026-04-01 05:41:13","endpoint":"employee_photo_added","method":"POST","ip":"223.225.110.102","data":{"employee_id":"NEW111","employee_name":"UDIT RAY","user_id":"2269"}}
+{"timestamp":"2026-04-01 05:42:54","endpoint":"employee_photo_added","method":"POST","ip":"223.225.107.102","data":{"employee_id":"NEW109","employee_name":"DEV RANJAN SHARMA","user_id":"2269"}}
+{"timestamp":"2026-04-01 05:45:17","endpoint":"employee_photo_added","method":"POST","ip":"157.35.80.74","data":{"employee_id":"","employee_name":"","user_id":""}}
+{"timestamp":"2026-04-01 05:45:33","endpoint":"employee_photo_added","method":"POST","ip":"157.35.95.155","data":{"employee_id":"UNH87413","employee_name":"GYARSA UIKEY","user_id":"2268"}}
+{"timestamp":"2026-04-01 05:45:34","endpoint":"employee_photo_added","method":"POST","ip":"157.35.95.155","data":{"employee_id":"UNH91753","employee_name":"ANIL UIKEY","user_id":"2268"}}
+{"timestamp":"2026-04-01 05:50:34","endpoint":"employee_photo_added","method":"POST","ip":"223.225.111.102","data":{"employee_id":"NEW108","employee_name":"RAVI RANJAN PRASAD","user_id":"2269"}}
+{"timestamp":"2026-04-01 05:52:13","endpoint":"employee_photo_added","method":"POST","ip":"223.225.111.102","data":{"employee_id":"NEW111","employee_name":"UDIT RAY","user_id":"2269"}}
+{"timestamp":"2026-04-01 05:58:22","endpoint":"employee_photo_added","method":"POST","ip":"223.225.103.102","data":{"employee_id":"UNH88300","employee_name":"BIMAN BISWASH","user_id":"2269"}}
+{"timestamp":"2026-04-01 06:01:23","endpoint":"employee_photo_added","method":"POST","ip":"47.11.4.17","data":{"employee_id":"UNH91656","employee_name":"KAILASH CHANDRA SWAIN","user_id":"2286"}}
+{"timestamp":"2026-04-01 06:07:13","endpoint":"employee_photo_added","method":"POST","ip":"152.59.198.249","data":{"employee_id":"NEW239","employee_name":"MAHADEV","user_id":"2281"}}
+{"timestamp":"2026-04-01 06:08:12","endpoint":"employee_photo_added","method":"POST","ip":"152.59.198.28","data":{"employee_id":"UNH91568","employee_name":"BHUKYA PRASHANTH KUMAR","user_id":"2281"}}
+{"timestamp":"2026-04-01 06:12:21","endpoint":"employee_photo_added","method":"POST","ip":"47.11.19.230","data":{"employee_id":"UNH91667","employee_name":"MAROTI BAPURAO SHASTRAKAR","user_id":"2286"}}
+{"timestamp":"2026-04-01 06:13:46","endpoint":"employee_photo_added","method":"POST","ip":"47.11.19.230","data":{"employee_id":"UNH91667","employee_name":"MAROTI BAPURAO SHASTRAKAR","user_id":"2286"}}
+{"timestamp":"2026-04-01 06:15:12","endpoint":"employee_photo_added","method":"POST","ip":"152.59.198.28","data":{"employee_id":"NEW238","employee_name":"SRIRAM BHOI","user_id":"2281"}}
+{"timestamp":"2026-04-01 06:16:51","endpoint":"employee_photo_added","method":"POST","ip":"157.32.118.37","data":{"employee_id":"NEW252","employee_name":"ANIL SHESHRAO KOLHE","user_id":"2293"}}
+{"timestamp":"2026-04-01 06:17:13","endpoint":"employee_photo_added","method":"POST","ip":"47.11.22.2","data":{"employee_id":"NEW224","employee_name":"VINOD CHINDHBAJI UVANATE","user_id":"2286"}}
+{"timestamp":"2026-04-01 06:17:28","endpoint":"employee_photo_added","method":"POST","ip":"152.59.198.28","data":{"employee_id":"UNH91571","employee_name":"SAHEB VYANKATI PARATWAGH","user_id":"2281"}}
+{"timestamp":"2026-04-01 06:20:15","endpoint":"employee_photo_added","method":"POST","ip":"47.11.16.98","data":{"employee_id":"NEW223","employee_name":"SHIWAJI ANANDRAO NEWARE","user_id":"2286"}}
+{"timestamp":"2026-04-01 07:24:47","endpoint":"employee_photo_added","method":"POST","ip":"152.57.159.242","data":{"employee_id":"NEW241","employee_name":"JAYESH  VYANKATI  PARATWAGH","user_id":"2281"}}
+{"timestamp":"2026-04-01 07:28:38","endpoint":"employee_photo_added","method":"POST","ip":"152.57.159.242","data":{"employee_id":"UNH91568","employee_name":"BHUKYA PRASHANTH KUMAR","user_id":"2281"}}
+{"timestamp":"2026-04-01 07:49:31","endpoint":"employee_photo_added","method":"POST","ip":"49.36.33.81","data":{"employee_id":"BB1804","employee_name":"Anurag Katolkar","user_id":"2"}}
+{"timestamp":"2026-04-01 07:53:41","endpoint":"employee_photo_added","method":"POST","ip":"157.32.113.215","data":{"employee_id":"UNH91266","employee_name":"Atul P Mahajan","user_id":"1329"}}
+{"timestamp":"2026-04-01 08:22:41","endpoint":"employee_photo_added","method":"POST","ip":"157.32.141.165","data":{"employee_id":"ALDSOCT12","employee_name":"Shubham Pilley","user_id":"1358"}}
+{"timestamp":"2026-04-01 09:57:28","endpoint":"employee_photo_added","method":"POST","ip":"110.225.37.99","data":{"employee_id":"6867","employee_name":"Mr. Umesh .","user_id":"1780"}}
+{"timestamp":"2026-04-01 09:59:38","endpoint":"employee_photo_added","method":"POST","ip":"110.225.37.99","data":{"employee_id":"0722","employee_name":"Mr. Ganesh Bandari","user_id":"1780"}}
+{"timestamp":"2026-04-01 10:02:12","endpoint":"employee_photo_added","method":"POST","ip":"110.225.37.99","data":{"employee_id":"1637","employee_name":"Mr. Thejas B B","user_id":"1780"}}
+{"timestamp":"2026-04-01 10:18:45","endpoint":"employee_photo_added","method":"POST","ip":"110.225.37.99","data":{"employee_id":"3722","employee_name":"Mr. Santhosh M B","user_id":"1780"}}
+{"timestamp":"2026-04-01 10:24:33","endpoint":"employee_photo_added","method":"POST","ip":"49.205.35.93","data":{"employee_id":"1637","employee_name":"Mr. Thejas B B","user_id":"1780"}}
+{"timestamp":"2026-04-01 10:43:55","endpoint":"employee_photo_added","method":"POST","ip":"157.33.250.109","data":{"employee_id":"UNH100579","employee_name":"Musheer Abdul Rafique","user_id":"1361"}}
+{"timestamp":"2026-04-01 10:47:20","endpoint":"employee_photo_added","method":"POST","ip":"157.33.250.109","data":{"employee_id":"UNH91328","employee_name":"Altaf Rehman","user_id":"1361"}}
+{"timestamp":"2026-04-01 10:48:39","endpoint":"employee_photo_added","method":"POST","ip":"157.33.250.109","data":{"employee_id":"ALDSNOV11","employee_name":"Tafazzul Abbas Husain","user_id":"1361"}}
+{"timestamp":"2026-04-01 10:52:27","endpoint":"employee_photo_added","method":"POST","ip":"157.33.250.109","data":{"employee_id":"ALDSOCT10","employee_name":"Ankush Dhakne","user_id":"1361"}}
+{"timestamp":"2026-04-01 10:54:31","endpoint":"employee_photo_added","method":"POST","ip":"157.33.250.109","data":{"employee_id":"ALDSOCT11","employee_name":"Ritesh Gupta","user_id":"1361"}}
+{"timestamp":"2026-04-01 12:15:44","endpoint":"employee_photo_added","method":"POST","ip":"106.221.187.46","data":{"employee_id":"UNH87437","employee_name":"KOTARU VENKATA RAO","user_id":"2278"}}
+{"timestamp":"2026-04-01 12:51:03","endpoint":"employee_photo_added","method":"POST","ip":"106.192.173.159","data":{"employee_id":"CNPIL20241161","employee_name":"GANAPATHI","user_id":"1558"}}
+{"timestamp":"2026-04-01 13:04:41","endpoint":"employee_photo_added","method":"POST","ip":"106.221.187.46","data":{"employee_id":"UNH91621","employee_name":"P. NAGESWARA RAO","user_id":"2278"}}
+{"timestamp":"2026-04-01 17:46:13","endpoint":"employee_photo_added","method":"POST","ip":"152.58.56.123","data":{"employee_id":"UNH89441","employee_name":"Krishna Kumar Mishra","user_id":"1605"}}

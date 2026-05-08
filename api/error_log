@@ -1,0 +1,149 @@
+[29-Jan-2026 20:07:18 UTC] Primary query failed, trying fallback: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'luminixp_gogas.tbl_employees' doesn't exist
+[29-Jan-2026 20:07:18 UTC] Database error in get_employees_for_tracking.php: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'luminixp_gogas.tbl_employees' doesn't exist
+[29-Jan-2026 20:07:18 UTC] Stack trace: #0 /home/luminixp/public_html/gogas/api/get_employees_for_tracking.php(62): PDOStatement->execute()
+#1 {main}
+[01-Feb-2026 13:15:48 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_client_visit.php on line 10
+[01-Feb-2026 13:15:48 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_client_visit.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_client_visit.php on line 10
+[01-Feb-2026 13:15:51 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_client_visit.php on line 10
+[01-Feb-2026 13:15:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_client_visit.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_client_visit.php on line 10
+[01-Feb-2026 13:15:52 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_client_visit.php on line 10
+[01-Feb-2026 13:15:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_client_visit.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_client_visit.php on line 10
+[01-Feb-2026 13:15:52 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_client_visit.php on line 10
+[01-Feb-2026 13:15:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_client_visit.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_client_visit.php on line 10
+[01-Feb-2026 13:15:53 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_client_visit.php on line 10
+[01-Feb-2026 13:15:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_client_visit.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_client_visit.php on line 10
+[01-Feb-2026 13:15:54 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_client_visit.php on line 10
+[01-Feb-2026 13:15:54 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_client_visit.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_client_visit.php on line 10
+[01-Feb-2026 17:25:29 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/get_employee_visits_report.php on line 13
+[01-Feb-2026 17:25:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/get_employee_visits_report.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/get_employee_visits_report.php on line 13
+[02-Feb-2026 09:45:28 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_location.php on line 10
+[02-Feb-2026 09:45:28 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_location.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_location.php on line 10
+[02-Feb-2026 09:45:33 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_location.php on line 10
+[02-Feb-2026 09:45:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_location.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_location.php on line 10
+[02-Feb-2026 09:45:38 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_location.php on line 10
+[02-Feb-2026 09:45:38 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_location.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_location.php on line 10
+[02-Feb-2026 09:45:43 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_location.php on line 10
+[02-Feb-2026 09:45:43 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_location.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_location.php on line 10
+[02-Feb-2026 09:54:05 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_location.php on line 13
+[02-Feb-2026 09:54:05 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_location.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_location.php on line 13
+[02-Feb-2026 10:01:49 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_location.php on line 13
+[02-Feb-2026 10:01:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_location.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_location.php on line 13
+[02-Feb-2026 11:23:03 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_location.php on line 14
+[02-Feb-2026 11:23:03 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_location.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_location.php on line 14
+[02-Feb-2026 11:23:23 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_location.php on line 14
+[02-Feb-2026 11:23:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_location.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_location.php on line 14
+[02-Feb-2026 11:26:50 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_location.php on line 14
+[02-Feb-2026 11:26:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_location.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_location.php on line 14
+[02-Feb-2026 11:27:10 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_location.php on line 14
+[02-Feb-2026 11:27:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_location.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_location.php on line 14
+[02-Feb-2026 11:27:21 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_location.php on line 14
+[02-Feb-2026 11:27:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_location.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_location.php on line 14
+[02-Feb-2026 11:27:37 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_location.php on line 14
+[02-Feb-2026 11:27:37 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_location.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_location.php on line 14
+[02-Feb-2026 11:27:56 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/save_location.php on line 14
+[02-Feb-2026 11:27:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/save_location.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/save_location.php on line 14
+[02-Feb-2026 11:37:43 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/get_employees_for_tracking.php on line 10
+[02-Feb-2026 11:37:43 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/get_employees_for_tracking.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/get_employees_for_tracking.php on line 10
+[02-Feb-2026 11:38:08 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 11:43:14 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 11:47:00 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 13:40:53 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 13:40:56 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 13:41:51 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 13:41:52 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 13:44:58 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/get_latest_location.php on line 10
+[02-Feb-2026 13:44:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/get_latest_location.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/get_latest_location.php on line 10
+[02-Feb-2026 13:45:13 UTC] PHP Warning:  require_once(../config/database.php): Failed to open stream: No such file or directory in /home/luminixp/public_html/gogas/api/get_latest_location.php on line 10
+[02-Feb-2026 13:45:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../config/database.php' (include_path='.:/opt/alt/php83/usr/share/pear:/opt/alt/php83/usr/share/php:/usr/share/pear:/usr/share/php') in /home/luminixp/public_html/gogas/api/get_latest_location.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/luminixp/public_html/gogas/api/get_latest_location.php on line 10
+[02-Feb-2026 13:45:22 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 13:50:10 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 13:50:51 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 13:52:15 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 14:02:46 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 14:18:30 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 14:20:06 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 14:22:22 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 14:22:54 UTC] get_employees_for_tracking.php: Found 124 employees
+[02-Feb-2026 14:31:32 UTC] get_employees_for_tracking.php: Found 124 employees
+[04-Feb-2026 05:44:23 UTC] get_employees_for_tracking.php: Found 124 employees
+[04-Feb-2026 06:15:07 UTC] get_employees_for_tracking.php: Found 124 employees
+[04-Feb-2026 06:16:13 UTC] get_employees_for_tracking.php: Found 124 employees
+[04-Feb-2026 06:25:45 UTC] get_employees_for_tracking.php: Found 124 employees
+[04-Feb-2026 06:26:53 UTC] get_employees_for_tracking.php: Found 124 employees
+[04-Feb-2026 06:26:54 UTC] get_employees_for_tracking.php: Found 124 employees
+[04-Feb-2026 06:26:54 UTC] get_employees_for_tracking.php: Found 124 employees
+[04-Feb-2026 09:12:08 UTC] get_employees_for_tracking.php: Found 124 employees
+[04-Feb-2026 09:14:21 UTC] get_employees_for_tracking.php: Found 124 employees
+[04-Feb-2026 09:21:49 UTC] get_employees_for_tracking.php: Found 124 employees
+[04-Feb-2026 09:22:21 UTC] get_employees_for_tracking.php: Found 124 employees
+[04-Feb-2026 09:22:21 UTC] get_employees_for_tracking.php: Found 124 employees
+[04-Feb-2026 09:22:22 UTC] get_employees_for_tracking.php: Found 124 employees

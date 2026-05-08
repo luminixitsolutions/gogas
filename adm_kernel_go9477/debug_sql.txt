@@ -1,0 +1,18 @@
+
+        SELECT 
+            tc.id,
+            ci.InvoiceNo,
+            ci.InvoiceDate,
+            ci.CustName,
+            ci.CellNo,
+            ci.PayType,
+            tp.ProductName,
+            tc.Qty,
+            tc.Total AS Amount
+        FROM tbl_customer_invoice_details_2025 tc
+        INNER JOIN tbl_cust_products_2025 tp ON tc.ProdId = tp.id
+        INNER JOIN tbl_customer_invoice_2025 ci ON tc.ServerInvId = ci.Unqid
+        WHERE 1  AND tp.CrossSell=1  AND tc.CreatedDate BETWEEN '2025-10-11' AND '2025-10-11' 
+        ORDER BY ci.InvoiceDate DESC, tc.id DESC
+        LIMIT 500
+    

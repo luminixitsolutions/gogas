@@ -1,0 +1,6 @@
+{"timestamp":"2026-03-29 13:33:00","endpoint":"employee_photo_added","method":"POST","ip":"152.59.126.60","data":{"employee_id":"ALDSAJMERDEC03","employee_name":"Prem Chand Gurjar","user_id":"1492"}}
+{"timestamp":"2026-03-29 13:35:07","endpoint":"employee_photo_added","method":"POST","ip":"152.59.126.60","data":{"employee_id":"ALDSAJMERDEC04","employee_name":"Sanjay","user_id":"1492"}}
+{"timestamp":"2026-03-29 13:44:06","endpoint":"employee_photo_added","method":"POST","ip":"152.59.126.60","data":{"employee_id":"ALDSAJMERDEC01","employee_name":"Ankit","user_id":"1492"}}
+{"timestamp":"2026-03-29 13:45:07","endpoint":"employee_photo_added","method":"POST","ip":"152.59.126.60","data":{"employee_id":"ALDSAJMERDEC02","employee_name":"Mangal Singh Rawat","user_id":"1492"}}
+{"timestamp":"2026-03-29 13:45:58","endpoint":"employee_photo_added","method":"POST","ip":"152.59.75.0","data":{"employee_id":"ALDSAJMERDEC04","employee_name":"Sanjay","user_id":"1492"}}
+{"timestamp":"2026-03-29 13:46:55","endpoint":"employee_photo_added","method":"POST","ip":"152.59.126.60","data":{"employee_id":"ALDSAJMERDEC03","employee_name":"Prem Chand Gurjar","user_id":"1492"}}

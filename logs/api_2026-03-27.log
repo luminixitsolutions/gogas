@@ -1,0 +1,3 @@
+{"timestamp":"2026-03-27 01:58:39","endpoint":"employee_photo_added","method":"POST","ip":"157.32.203.233","data":{"employee_id":"UNH89736","employee_name":"Uday Ghorpade","user_id":"1356"}}
+{"timestamp":"2026-03-27 03:21:36","endpoint":"employee_photo_added","method":"POST","ip":"49.35.210.179","data":{"employee_id":"UNH91259","employee_name":"Vishwanath Mishra","user_id":"1605"}}
+{"timestamp":"2026-03-27 18:47:50","endpoint":"employee_photo_added","method":"POST","ip":"27.60.9.87","data":{"employee_id":"UNH91259","employee_name":"Vishwanath Mishra","user_id":"1605"}}

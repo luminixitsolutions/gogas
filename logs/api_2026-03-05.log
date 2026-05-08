@@ -1,0 +1,10 @@
+{"timestamp":"2026-03-05 11:07:31","endpoint":"employee_photo_added","method":"POST","ip":"117.98.94.132","data":{"employee_id":"CPALDSME20230203","employee_name":"Ramphool Bairwa","user_id":"1717"}}
+{"timestamp":"2026-03-05 11:10:05","endpoint":"employee_photo_added","method":"POST","ip":"157.34.28.91","data":{"employee_id":"UNH92573","employee_name":"Vineet Kushwaha","user_id":"1610"}}
+{"timestamp":"2026-03-05 11:19:23","endpoint":"employee_photo_added","method":"POST","ip":"152.59.25.68","data":{"employee_id":"UNH91258","employee_name":"Dinesh kumar Jaiswal","user_id":"1605"}}
+{"timestamp":"2026-03-05 11:20:24","endpoint":"employee_photo_added","method":"POST","ip":"152.59.24.87","data":{"employee_id":"UNH91257","employee_name":"Nilesh Patel","user_id":"1605"}}
+{"timestamp":"2026-03-05 12:12:02","endpoint":"employee_photo_added","method":"POST","ip":"223.184.253.216","data":{"employee_id":"CPALDSME20230071","employee_name":"Mahesh Gurjar","user_id":"1712"}}
+{"timestamp":"2026-03-05 12:21:41","endpoint":"employee_photo_added","method":"POST","ip":"223.184.131.17","data":{"employee_id":"CPALDSME20230073","employee_name":"Ramavtar Bairwa","user_id":"1711"}}
+{"timestamp":"2026-03-05 12:30:55","endpoint":"employee_photo_added","method":"POST","ip":"42.105.235.12","data":{"employee_id":"CPALDSME20230075","employee_name":"Sagar Saini","user_id":"1713"}}
+{"timestamp":"2026-03-05 16:30:21","endpoint":"employee_photo_added","method":"POST","ip":"27.60.7.170","data":{"employee_id":"UNH92574","employee_name":"Rahul Shrivas","user_id":"1610"}}
+{"timestamp":"2026-03-05 16:35:02","endpoint":"employee_photo_added","method":"POST","ip":"152.59.28.90","data":{"employee_id":"UNH91256","employee_name":"Saurabh Kushwaha","user_id":"1605"}}
+{"timestamp":"2026-03-05 16:43:57","endpoint":"employee_photo_added","method":"POST","ip":"152.59.28.90","data":{"employee_id":"UNH91259","employee_name":"Vishwanath Mishra","user_id":"1605"}}

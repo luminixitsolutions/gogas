@@ -1,0 +1,2 @@
+{"timestamp":"2026-03-01 04:25:09","endpoint":"employee_photo_added","method":"POST","ip":"42.105.235.10","data":{"employee_id":"CPALDSME20230237","employee_name":"Aman Singh","user_id":"1718"}}
+{"timestamp":"2026-03-01 10:06:12","endpoint":"employee_photo_added","method":"POST","ip":"157.34.4.250","data":{"employee_id":"UNH89337","employee_name":"Omprakash Raikwar","user_id":"1607"}}

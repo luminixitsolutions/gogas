@@ -1,0 +1,6 @@
+{"timestamp":"2026-03-24 06:14:44","endpoint":"employee_photo_added","method":"POST","ip":"106.196.21.251","data":{"employee_id":"4267","employee_name":"Mr. Kafil .","user_id":"1801"}}
+{"timestamp":"2026-03-24 06:32:57","endpoint":"employee_photo_added","method":"POST","ip":"106.196.17.251","data":{"employee_id":"7449","employee_name":"Mr. Pankaj Kumar","user_id":"1801"}}
+{"timestamp":"2026-03-24 09:30:39","endpoint":"employee_photo_added","method":"POST","ip":"157.33.215.204","data":{"employee_id":"UNH91327","employee_name":"Yash Gupta","user_id":"1361"}}
+{"timestamp":"2026-03-24 10:14:31","endpoint":"employee_photo_added","method":"POST","ip":"49.35.193.18","data":{"employee_id":"UNH92572","employee_name":"Ajay Choudhary","user_id":"1607"}}
+{"timestamp":"2026-03-24 16:43:13","endpoint":"employee_photo_added","method":"POST","ip":"152.57.108.243","data":{"employee_id":"4074","employee_name":"Mr. Nagaraja .","user_id":"1782"}}
+{"timestamp":"2026-03-24 17:34:42","endpoint":"employee_photo_added","method":"POST","ip":"152.59.30.36","data":{"employee_id":"UNH91259","employee_name":"Vishwanath Mishra","user_id":"1605"}}
