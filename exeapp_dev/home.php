@@ -170,6 +170,16 @@ if ($showPopup) {
                 menuIcon("tasks", "create_task.jpg", "Tasks");
                 menuIcon("employee", "referemp.jpeg", "Employee");
                 menuIcon("company", "company-policy.jpg", "Company");
+                ?>
+                <div class="col-4 col-md-2 mb-3">
+                    <a href="gogas-connect-videos.php">
+                        <div class="avatar avatar-70 mb-1 rounded">
+                            <div class="background"><img src="icons/survey.jpg" alt=""></div>
+                        </div>
+                        <p class="text-secondary"><small>Gogas Connect Videos</small></p>
+                    </a>
+                </div>
+                <?php
                 //menuIcon("controlroom", "control_room.jpg", "Control Room");
                  //menuIcon("refer", "referemp.jpeg", "Refer & Earn");
                 //menuIcon("prrequest", "leave_request.jpg", "PR Request");

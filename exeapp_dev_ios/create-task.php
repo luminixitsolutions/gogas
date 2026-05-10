@@ -48,7 +48,7 @@ $EmailId = $row11['EmailId']; ?>
 
 <style>
     body{ background: #f5f7fb; font-family: 'Roboto', sans-serif; }
-    .app-card{ background: #fff; border-radius: 18px; padding: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.05); margin-top: 20px; }
+    .app-card{ background: #fff; border-radius: 18px; box-shadow: 0 8px 25px rgba(0,0,0,0.05); margin-top: 20px; }
     .app-title{ font-size: 18px; font-weight: 600; margin-bottom: 20px; text-align: center; }
     .app-card .form-control{ border-radius: 12px; border: 2px solid #4f46e5 !important; background: #f9fafc !important; padding: 14px 15px !important; color: #1a1a1a !important; }
     .app-card .form-control:focus{ border-color: #4f46e5 !important; background: #fff !important; box-shadow: 0 0 0 3px rgba(79,70,229,0.2) !important; outline: none !important; }

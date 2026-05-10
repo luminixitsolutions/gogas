@@ -133,6 +133,8 @@ $group = $_GET['group'] ?? '';
                   
                    
                     <?php menuItem("view-cleanliness.php", "throw-trash.png", "cleanliness"); ?>
+
+                    <?php menuItem("my-added-employees.php", "referemp.jpeg", "Employees"); ?>
                   
                   
  

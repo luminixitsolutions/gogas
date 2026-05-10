@@ -160,7 +160,7 @@ if ($id !== '') {
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <style>
         body{ background: #f5f7fb; font-family: 'Roboto', sans-serif; }
-        .app-card{ background: #fff; border-radius: 18px; padding: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.05); margin-top: 20px; }
+        .app-card{ background: #fff; border-radius: 18px; box-shadow: 0 8px 25px rgba(0,0,0,0.05); margin-top: 20px; }
         .app-title{ font-size: 18px; font-weight: 600; margin-bottom: 20px; text-align: center; }
         .app-input, .app-card .form-control{ width: 100% !important; border-radius: 12px; border: 2px solid #016bb5 !important; padding: 14px 15px !important; font-size: 16px !important; background: #f9fafc !important; color: #1a1a1a !important; min-height: 50px !important; -webkit-appearance: none !important; appearance: none !important; box-sizing: border-box !important; display: block !important; line-height: 1.5 !important; }
         .app-card .form-control:focus{ border-color: #016bb5 !important; background: #fff !important; box-shadow: 0 0 0 3px rgba(1,107,181,0.2) !important; outline: none !important; }

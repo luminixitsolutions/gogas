@@ -18,25 +18,35 @@ $Uploadurl = "https://kwickfoods.in";
 date_default_timezone_set("Asia/Kolkata");
 
 function getList($sql){
-  global $conn;  
+  global $conn;
+    $row3 = array();
     $res2 = $conn->query($sql);
-    while($row2 = $res2->fetch_assoc()){
+    if (!$res2) {
+        return $row3;
+    }
+    while ($row2 = $res2->fetch_assoc()) {
         $row3[] = $row2;
     }
     return $row3;
 }
 
 function getRecord($sql){
-  global $conn;  
+  global $conn;
     $res2 = $conn->query($sql);
-	$row2 = $res2->fetch_assoc();
+    if (!$res2) {
+        return null;
+    }
+    $row2 = $res2->fetch_assoc();
     return $row2;
 }
 
 function getRow($sql){
-  global $conn;  
+  global $conn;
     $res2 = $conn->query($sql);
-	$row2 = mysqli_num_rows($res2);
+    if (!$res2) {
+        return 0;
+    }
+    $row2 = mysqli_num_rows($res2);
     return $row2;
 }
 ?>

@@ -41,7 +41,7 @@ $UserId = $_SESSION['User']['id']; ?>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/1.1.3/sweetalert.css">
     <style>
     body{ background: #f5f7fb; font-family: 'Roboto', sans-serif; }
-    .app-card{ background: #ffffff; border-radius: 18px; padding: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.05); margin-top: 20px; }
+    .app-card{ background: #ffffff; border-radius: 18px; box-shadow: 0 8px 25px rgba(0,0,0,0.05); margin-top: 20px; }
     .app-title{ font-size: 18px; font-weight: 600; margin-bottom: 20px; text-align: center; }
     .app-input-group{ margin-bottom: 18px; }
     .app-input{

@@ -169,7 +169,7 @@ $advancesalary = $totalsalary * (40 / 100);
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/1.1.3/sweetalert.css">
     <style>
         body { background: #f5f7fb; font-family: 'Roboto', sans-serif; }
-        .app-card { background: #fff; border-radius: 18px; padding: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.05); margin-top: 16px; }
+        .app-card { background: #fff; border-radius: 18px; box-shadow: 0 8px 25px rgba(0,0,0,0.05); margin-top: 16px; }
         .app-title { font-size: 18px; font-weight: 600; margin-bottom: 8px; text-align: center; color: #1a1a1a; }
         .app-sub { font-size: 13px; color: #6b7280; text-align: center; margin-bottom: 20px; }
         .section-label { font-size: 12px; font-weight: 600; color: #016bb5; text-transform: uppercase; letter-spacing: 0.5px; margin: 18px 0 10px; }

@@ -1545,6 +1545,19 @@ if (!isset($Options) || !is_array($Options)) {
 </li>
 <?php } ?>
 
+<?php if(in_array("175", $Options)) {?>
+<li class="sidenav-item">
+<a href="gogass-connect-videos.php" class="sidenav-link">
+<div>Gogass Connect Videos</div>
+<?php if($Page=='Gogass-Connect-Videos') {?>
+<div class="pl-1 ml-auto">
+<span class="badge badge-dot badge-primary"></span>
+</div>
+<?php } ?>
+</a>
+</li>
+<?php } ?>
+
         <li class="sidenav-item <?php if($MainPage=='Account') {?> open active <?php } ?>">
             <a href="javascript:" class="sidenav-link sidenav-toggle">
                 
